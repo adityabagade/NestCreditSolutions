@@ -1,0 +1,66 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <meta name="description"
+          content="Nest Credit Solutions helps individuals and businesses explore suitable loan and financing solutions based on their requirements." />
+
+    <meta name="robots"
+          content="index, follow" />
+
+    <meta name="author"
+          content="Nest Credit Solutions" />
+
+    <meta name="theme-color"
+          content="#ffffff" />
+
+    <base href="/" />
+
+    <ResourcePreloader />
+
+    <link rel="stylesheet"
+          href="@Assets["lib/bootstrap/dist/css/bootstrap.min.css"]" />
+
+    <link rel="stylesheet"
+          href="@Assets["app.css"]" />
+
+    <link rel="stylesheet"
+          href="@Assets["NestCreditSolutions.Web.styles.css"]" />
+
+    <ImportMap nonce="@CspNonce" />
+
+    <link rel="icon"
+          type="image/png"
+          href="favicon.png" />
+
+    <HeadOutlet />
+
+</head>
+
+<body>
+
+    <Routes />
+
+    <ReconnectModal />
+
+    <script src="@Assets["_framework/blazor.web.js"]"></script>
+
+</body>
+
+</html>
+
+@code {
+    private string? CspNonce =>
+        HttpContextAccessor.HttpContext?
+            .Items["CspNonce"]?
+            .ToString();
+}

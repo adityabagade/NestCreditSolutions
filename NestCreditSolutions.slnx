@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NestCreditSolutions.Application/NestCreditSolutions.Application.csproj" />
+    <Project Path="src/NestCreditSolutions.Domain/NestCreditSolutions.Domain.csproj" />
+    <Project Path="src/NestCreditSolutions.Infrastructure/NestCreditSolutions.Infrastructure.csproj" />
+    <Project Path="src/NestCreditSolutions.Web/NestCreditSolutions.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NestCreditSolutions.IntegrationTests/NestCreditSolutions.IntegrationTests.csproj" />
+    <Project Path="tests/NestCreditSolutions.UnitTests/NestCreditSolutions.UnitTests.csproj" />
+  </Folder>
+</Solution>
